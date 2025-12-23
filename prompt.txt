@@ -9,7 +9,7 @@ Styling: Use Tailwind CSS (loaded via CDN) for all styling. Ensure a modern, res
 
 JavaScript: Use vanilla JavaScript (ES6+) for all client-side logic.
 
-LLM Integration: Integrate with the Gemini API, specifically using the gemini-2.5-flash-preview-05-20 model via its generateContent endpoint.
+LLM Integration: Integrate with the Gemini API, specifically using the gemini-3-flash-preview model via its generateContent endpoint.
 
 II. User Interface (UI) & User Experience (UX):
 
@@ -139,7 +139,7 @@ Define the responseSchema to be sent in the generationConfig to the Gemini API. 
 
 API Call (App.handleFormSubmit):
 
-Make an asynchronous fetch POST request to the GEMINI_API_BASE_URL (https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-05-20:generateContent).
+Make an asynchronous fetch POST request to the GEMINI_API_BASE_URL (https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent).
 
 Include the API key (from input or environment).
 
